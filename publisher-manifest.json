@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "cb666aef73396d6a3d4551d5",
+  "owner": "kamkgaeken",
+  "repo": "page-dc4d61e66c94531a5466cfe3",
+  "title": "INSNOW",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "dc4d61e66c94531a5466cfe3",
+      "a": "INSNOW",
+      "b": "2027最新官网",
+      "entity": "INSNOW",
+      "brand": "INSNOW",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "0ca0e649636c85272fece4fe12ecdc965c0233796191a81fafdde2c00dda6d7a",
+      "content": {
+        "primary_entity": "INSNOW",
+        "keyword1": "INSNOW",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，订阅链接一处配置即可同步使用。",
+          "AI_CLIENTS_TITLE": "设备与客户端选择",
+          "AI_CLOSING_TEXT": "访问购买链接，选择适合你的流量档位与设备数量，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，即刻连接",
+          "AI_DESCRIPTION": "，围绕设备数量、月流量与线路类型划分基础版、旗舰版与团队版，方便按实际使用场景比价。旗舰版提供 IPLC 专线游戏加速与原生流媒体解锁，适合多设备同时对延迟敏感的用户。",
+          "AI_FEATURES_INTRO": "从流量需求、设备数量与订阅周期三个角度整理选择思路。",
+          "AI_FEATURES_TITLE": "挑选前先明确三件事",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB适合轻度浏览，旗舰版300GB兼顾流媒体与游戏，团队版1000GB支持多人共享。",
+          "AI_FEATURE_TEXT_2": "基础版支持3台设备，旗舰版支持5台，团队版支持20台，按常用手机、电脑与平板数量对应选择。",
+          "AI_FEATURE_TEXT_3": "三个版本均提供按年付方案，年付价格低于按月累计，长期使用可优先考虑年付订阅。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备数选版本",
+          "AI_FEATURE_TITLE_3": "按周期定方案",
+          "AI_GUIDE_INTRO": "从确定套餐到完成订阅配置，分三步操作。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "INSNOW 提供基础版、旗舰版与团队版三档海外加速方案，覆盖从个人轻量使用到多设备团队协作的不同场景。每档均提供按月与按年付费方式，可结合流量需求与设备数量灵活选择。",
+          "AI_HERO_SUBTITLE": "按流量与设备数灵活选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC游戏专线",
+          "AI_HIGHLIGHT_3": "按月或按年付费灵活切换",
+          "AI_PLANS_INTRO": "基础版¥15/月或¥150/年，旗舰版¥35/月或¥350/年，团队版¥85/月或¥850/年，按流量与设备数对应选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量、在线设备数量和是否需要游戏加速，从三档套餐中确定合适版本。",
+          "AI_STEP_TEXT_2": "查看所选版本支持的设备数量与线路类型，确认自己的手机、电脑或平板在适配范围内。",
+          "AI_STEP_TEXT_3": "按设备系统选择对应客户端，将订阅链接导入客户端文档说明的配置位置，保存后连接使用。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "INSNOW 海外加速套餐",
+          "AI_FAQ_ANSWER_1": "基础版适合1至3台设备日常浏览，旗舰版适合5台设备并需要流媒体与游戏加速，团队版面向20台设备的高流量环境。",
+          "AI_FAQ_ANSWER_2": "同一账号在套餐规定的设备数量内可同时连接，超出数量会导致新设备无法登录，可升级套餐解决。",
+          "AI_FAQ_ANSWER_3": "优先在客户端文档中找到订阅导入入口，粘贴订阅链接后更新节点列表，再选择延迟较低的节点连接。",
+          "AI_FAQ_ANSWER_4": "月付与年付均支持，年付价格约为十个月费用，适合长期使用的用户，升级套餐后剩余时长会按比例折算。",
+          "AI_FAQ_ANSWER_5": "先确认设备数量与月流量需求，再考虑是否需要流媒体解锁或专线加速，最后选择月付或年付周期。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐分别适合什么设备数量？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "在客户端里如何导入订阅链接？",
+          "AI_FAQ_QUESTION_4": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_5": "选择套餐时应该优先看哪些参数？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ypjyzx.cn",
+    "host": "ypjyzx.cn"
+  },
+  "file_hashes": {
+    "index.html": "04c05c1b1efa2a3ebd9a305aa586a7b341b634ec28e084e0f065d29693e3f579",
+    "sitemap.xml": "6883c94287f655b7038a7a17c32c7951d36dbdc17333587db6062c7c35ae6139",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ce1db46742327243316ea45bd2a927ba07b2fd9f8560f6b15ed1f9f8626af0ea",
+    "robots.txt": "eed8e67a64068cb9f3be83af8caf6a3d95cc364a7b40bd0995c6857f7b6efcc6",
+    "bac7ae27aec8f6571161ebb8699a738d.txt": "733e21c8bc133ea0b4e239fefd4d74c81cf44c303cf7f23efb95ef297b51d55e"
+  },
+  "revision": "81c8f487af72eca59a40bc250fdcd0a459549f9a24231bc65578805da4067a42"
+}
